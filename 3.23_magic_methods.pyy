@@ -1,0 +1,14 @@
+
+class Price:
+    def __init__(self, amount):
+        self.amount = amount
+
+    def __add__(self, other):
+        return self.amount + other.amount
+
+p1 = Price(100)
+p2 = Price(200)
+
+total = p1 + p2
+
+print("Total Price:", total)
